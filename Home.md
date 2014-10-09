@@ -31,7 +31,7 @@ This sections defines the format in which the variables, constants, methods and 
 
 Variables and Methods/Functions will start with lower case letters and from the second word and on, capital letters, as follows:
 
-`type_T nameOfVariable;`
+`type_T nameOfVariable;`    <br />
 `type_T nameOfMethod(type_T nameOfParameter1, type_T nameOfParameter2)`
 
 [to be continued...]
