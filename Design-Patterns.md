@@ -50,7 +50,7 @@ Observations: The main method will have the opening brace in the following line 
 Conditions that have only one or no statements will be allowed to omit their braces within, as follows:
 
 `for (i = 0; i < n; i++)`    <br />
-&nbsp;&nbsp;&nbsp;&nbsp;`if (i = x) // Note that if is only one statement, even if it has two lines`    <br />
+&nbsp;&nbsp;&nbsp;&nbsp;`if (i = x) // Note that if is only 1 statement, even if it has 2 lines`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`callMethod (x);`    <br />
 
 1.3. _Pointers_
@@ -61,6 +61,6 @@ Pointers will have their symbols immediately before variables, **NOT TYPES OF VA
 
 The same definition goes for the situations where a pointer argument is passed, the reference sign will be attached to the variable name, as follows:
 
-`type_T method (typeAddress &address)`    <br />
+`type_T callMethod (typeAddress &address)`    <br />
 
 [to be continued...]
