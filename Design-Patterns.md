@@ -37,7 +37,7 @@ The size of a _tab_ inside the codes will be defined as 4, that is, an indentati
 &nbsp;&nbsp;&nbsp;&nbsp;`}`    <br />
 `}`    <br />
 
-Observations: The main method will have the opening brace in the following line instead of the same line. `else` conditions will be inserted in the same line of their corresponding `if`. Also, instructions will have **_spaces_** between **parenthesis**, **braces**, **mathematical operations**, etc, with the exception of the _first and last letters inside of them_, and the _parenthesis immediately after a method call_, as follows:
+Observations: The main method will have the opening brace in the following line instead of the same line. `else` conditions will be inserted in the same line of their corresponding `if`. Also, instructions will have **_spaces_** between **parenthesis**, **braces**, **mathematical operations**, etc, with the exception of the _first and last letters inside of them_, and the _parenthesis immediately after a method call or definition_, as follows:
 
 `if (x + y == 15) {`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;`callMethod1(type_T parameter1, type_T parameter2);`    <br />
@@ -52,4 +52,9 @@ Observations: The main method will have the opening brace in the following line 
 Pointers will have their symbols immediately before variables, **NOT TYPES OF VARIABLES**, as follows:
 
 `type_T *variable1, *variable2, *variable3;`    <br />
+
+The same definition goes for the situations where a pointer argument is passed, the reference sign will be attached to the variable name, as follows:
+
+`type_T method(typeAddress &address)`    <br />
+
 [to be continued...]
