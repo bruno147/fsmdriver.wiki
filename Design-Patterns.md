@@ -15,7 +15,7 @@ Variables and Methods/Functions will start with lower case letters and from the 
 
 1.2. _Constants declarations_
 
-Constants will have their names in capital letter, to their full extent, as follow:
+Constants will have their names in capital letter, to their full extent, as follows:
 
 `const type_T NAMEOFCONSTANT = value;`
 
