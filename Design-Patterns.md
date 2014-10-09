@@ -26,7 +26,7 @@ The size of a _tab_ inside the codes will be defined as 4, that is, an indentati
 `int main(int argc, char *argv[])`    <br />
 `{`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;`...`    <br />
-&nbsp;&nbsp;&nbsp;&nbsp;`while (x = y) {`    <br />
+&nbsp;&nbsp;&nbsp;&nbsp;`while (x == y) {`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`...`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`doSomething();`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`if (error) {`    <br />
@@ -47,4 +47,9 @@ Observations: The main method will have the opening brace in the following line 
 &nbsp;&nbsp;&nbsp;&nbsp;`callMethod2(type_T y);`    <br />
 `}`    <br />
 
+1.3. _Pointers_
+
+Pointers will have their symbols immediately before variables, **NOT TYPES OF VARIABLES**, as follows:
+
+`type_T *variable1, *variable2, *variable3;`    <br />
 [to be continued...]
