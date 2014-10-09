@@ -23,29 +23,35 @@ Constants will have their names in capital letter, to their full extent, as foll
 
 The size of a _tab_ inside the codes will be defined as 4, that is, an indentation is what could be replaced as 4 spaces, in a visual matter. Further on, _indentation_ style will be defined as **_K&R style_**[3], which consists of: the **command** (header), followed by the **opening brace** in the same line, then the **statements within the command** (inside the braces, beginning in the line after the header) are indented (+1 _tab_ difference related to the header of the command), and finally the **closing brace** in the same indentation level as the header, as follows:
 
-`int main(int argc, char *argv[])`    <br />
+`int main (int argc, char *argv[])`    <br />
 `{`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;`...`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;`while (x == y) {`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`...`    <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`doSomething();`    <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`doSomething ();`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`if (error) {`    <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`correctError();`    <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`correctError ();`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`} else {`    <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`continueNormally();`    <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`continueNormally ();`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`}`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;`}`    <br />
 `}`    <br />
 
-Observations: The main method will have the opening brace in the following line instead of the same line. `else` conditions will be inserted in the same line of their corresponding `if`. Also, instructions will have **_spaces_** between **parenthesis**, **braces**, **mathematical operations**, etc, with the exception of the _first and last letters inside of them_, and the _parenthesis immediately after a method call or definition_, as follows:
+Observations: The main method will have the opening brace in the following line instead of the same line. `else` conditions will be inserted in the same line of their corresponding `if`. Also, instructions will have **_spaces_** between **parenthesis**, **braces**, **mathematical operations**, etc, with the exception of the _first and last letters inside of them_, as follows:
 
 `if (x + y == 15) {`    <br />
-&nbsp;&nbsp;&nbsp;&nbsp;`callMethod1(type_T parameter1, type_T parameter2);`    <br />
-&nbsp;&nbsp;&nbsp;&nbsp;`callMethod2(type_T parameter);`    <br />
+&nbsp;&nbsp;&nbsp;&nbsp;`callMethod1 (parameter1, parameter2);`    <br />
+&nbsp;&nbsp;&nbsp;&nbsp;`callMethod2 (parameter);`    <br />
 `} else {`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;`x = (y + 15) / 15;`    <br />
-&nbsp;&nbsp;&nbsp;&nbsp;`callMethod3(type_T x);`    <br />
+&nbsp;&nbsp;&nbsp;&nbsp;`callMethod3 (x);`    <br />
 `}`    <br />
+
+Conditions that have only one or no statements will be allowed to omit their braces within, as follows:
+
+`for (i = 0; i < n; i++)`    <br />
+&nbsp;&nbsp;&nbsp;&nbsp;`if (i = x) // Note that if is only one statement, even if it has two lines`    <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`callMethod (x);`    <br />
 
 1.3. _Pointers_
 
@@ -55,6 +61,6 @@ Pointers will have their symbols immediately before variables, **NOT TYPES OF VA
 
 The same definition goes for the situations where a pointer argument is passed, the reference sign will be attached to the variable name, as follows:
 
-`type_T method(typeAddress &address)`    <br />
+`type_T method (typeAddress &address)`    <br />
 
 [to be continued...]
