@@ -44,7 +44,7 @@ Observations: The main method will have the opening brace in the following line 
 &nbsp;&nbsp;&nbsp;&nbsp;`callMethod2(type_T parameter);`    <br />
 `} else {`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;`x = (y + 15) / 15;`    <br />
-&nbsp;&nbsp;&nbsp;&nbsp;`callMethod2(type_T y);`    <br />
+&nbsp;&nbsp;&nbsp;&nbsp;`callMethod3(type_T x);`    <br />
 `}`    <br />
 
 1.3. _Pointers_
