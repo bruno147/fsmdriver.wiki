@@ -8,7 +8,7 @@ This sections defines the format in which the variables, constants, methods and 
 
 1.1. _Variables and Methods/Functions declarations_
 
-Variables and Methods/Functions will start with lower case letters and from the second word and on, capital letters, as follows:
+Variables and Methods/Functions will start with lower case letters and from the second word and on, capital letters at the beginning of every word, as follows:
 
 `type_T nameOfVariable;`    <br />
 `type_T nameOfMethod(type_T nameOfParameter1, type_T nameOfParameter2);`
