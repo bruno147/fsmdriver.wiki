@@ -1,14 +1,39 @@
 **Desing Patterns**
 
+The definitions of how to code the FSMDriver will be built over the premise that the pilot is programmed in the C++ language, so, it goes without saying that the commands and pieces of code provided in this Design Patterns section are valid for C++ arquives of extension ".cpp" and ".h" inside this repository.
+
 1. _Structural Design Patterns_
 
 This sections defines the format in which the variables, constants, methods and other parameters of the codes should be created and referred to.
 
-1.1. _Variables and Methods/Functions_
+1.1. _Variables and Methods/Functions declarations_
 
 Variables and Methods/Functions will start with lower case letters and from the second word and on, capital letters, as follows:
 
 `type_T nameOfVariable;`    <br />
-`type_T nameOfMethod(type_T nameOfParameter1, type_T nameOfParameter2)`
+`type_T nameOfMethod(type_T nameOfParameter1, type_T nameOfParameter2);`
 
+1.2. _Constants declarations_
+
+Constants will have their names in capital letter, to their full extent, as follow:
+
+`const type_T NAMEOFCONSTANT = value;`
+
+1.3. _Indentation style_
+
+The size of a _tab_ inside the codes will be defined as 4, that is, an indentation is what could be replaced as 4 spaces, in a visual matter. Further on, _indentation_ style will be defined as **_K&R style_**, which consists of: the **command** (header), followed by the **opening brace** in the same line, then the **statements within the command** (inside the braces, beginning in the line after the header) are indented (+1 _tab_ difference related to the header of the command), and finally the **closing brace** in the same indentation level as the header, as follows:
+
+`int main(int argc, char *argv[])    <br />
+{
+\t ...
+\t while (x = y) {
+\t \t ...
+\t \t doSomething();
+\t \t if (error) {
+\t \t \t correctError();
+\t \t } else {
+\t \t \t continueNormally();
+\t \t }
+\t }
+}`
 [to be continued...]
