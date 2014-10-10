@@ -11,7 +11,7 @@ This sections defines the format in which the variables, constants, methods and 
 Variables and Methods/Functions will start with lower case letters and from the second word and on, capital letters at the beginning of every word, as follows:
 
 `type_T nameOfVariable;`    <br />
-`type_T nameOfMethod(type_T nameOfParameter1, type_T nameOfParameter2);`
+`type_T nameOfMethod (type_T nameOfParameter1, type_T nameOfParameter2);`
 
 1.2. _Constants declarations_
 
@@ -21,7 +21,7 @@ Constants will have their names in capital letter, to their full extent, as foll
 
 1.3. _Indentation style_
 
-The size of a _tab_ inside the codes will be defined as 4, that is, an indentation is what could be replaced as 4 spaces, in a visual matter. Further on, _indentation_ style will be defined as **_K&R style_**[3], which consists of: the **command** (header), followed by the **opening brace** in the same line, then the **statements within the command** (inside the braces, beginning in the line after the header) are indented (+1 _tab_ difference related to the header of the command), and finally the **closing brace** in the same indentation level as the header, as follows:
+The size of a _tab_ inside the codes will be defined as 4, that is, an indentation is what could be replaced as 4 spaces, in a visual matter. Further on, _indentation_ style will be defined as **_K&R style_**[3], which consists of: the **command** (header), followed by the **opening brace** in the same line, then the **statements within the command** (inside the braces, beginning in the line after the header) are indented (+1 _tab_ difference related to the header of the command), and finally the **closing brace** in the same indentation level as the header, one separate line further, as follows:
 
 `int main (int argc, char *argv[])`    <br />
 `{`    <br />
@@ -37,7 +37,7 @@ The size of a _tab_ inside the codes will be defined as 4, that is, an indentati
 &nbsp;&nbsp;&nbsp;&nbsp;`}`    <br />
 `}`    <br />
 
-Observations: The main method will have the opening brace in the following line instead of the same line. `else` conditions will be inserted in the same line of their corresponding `if`. Also, instructions will have **_spaces_** between **parenthesis**, **braces**, **mathematical operations**, etc, with the exception of the _first and last letters inside of them_, as follows:
+Observations: The `main` method will have the opening brace in the following line instead of the same line. Any `else` conditions will be inserted in the same line of their corresponding `if`'s closing brace. Also, instructions will have **_spaces_** between **parenthesis**, **braces**, **mathematical operations**, etc, with the exception of the _first and last letters inside of them_, as follows:
 
 `if (x + y == 15) {`    <br />
 &nbsp;&nbsp;&nbsp;&nbsp;`callMethod1 (parameter1, parameter2);`    <br />
