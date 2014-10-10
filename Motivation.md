@@ -17,6 +17,10 @@ TORCS started some years ago to have its own competitions, where groups of devel
 The method of choice to submit the pilot to future TORCS competitions is, naturally, a finite state machine. A brief explanation of the behavior of this method will be given in this wiki, for more information[2], finite state machines are widespread over the academic knowledge in books and in the web.   <br />
 Finite State Machines (FSM), Finite-State Automaton, or even the simple State Machine, are designations of the same model. They all describe a **mathematical model of computation** used in computer programs, such as this one, and also in sequential logic circuits. FSM has a typical _abstract machine_ behavior, with a limited number of states, and, by definition, can be only and exclusively in one of these states at a time. The state in which the machine is in a present/defined moment will be hereby called the _current state_, as a matter of convenience. The machine changes its current state when triggered by a pre-defined event, also hereby called a _transition_.   <br />
 Thus, to sum up, a FSM is a model defined by states, which the _current state_ is changed every time a _transition_ defined by the designated conditions is triggered.   <br />
-@todo FSMDriver States' explanations
+
+**ADD**:   <br />
+         **[1]** Why FSMDriver was chosen? What are its advantages in relation to state-of-art pilots?   <br />
+         **[2]** FSMDriver States' explanations.   <br />
+         **[3]** Result obtaining method.   <br />
 
 [...] @todo body of wiki
